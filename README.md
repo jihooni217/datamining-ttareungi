@@ -2,6 +2,8 @@
 
 **날씨와 시간만으로 따릉이 대여량을 예측하고, 가장 잘 맞히는 모델을 `for`문으로 자동으로 찾는 프로젝트**
 
+데이터마이닝 수업 팀 프로젝트 · 3인 팀 팀장 ([맡은 역할](#맡은-역할))
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
